@@ -1,73 +1,91 @@
- ### Ola! Eu sou o Vitor Lopes 🙋‍♂️
-- 🔭 Desenvolvedor de Software e Cientista de dados com IA 
-- 🌱 Estou estudando de tudo um pouco
-- ⚡ Fun fact: Jogador de Basquete em horas vagas
--  Formado em Sitemas da informação e realizando Pos Graduação de Ciencia de Dados com IA
+<div align="center">
 
-<div>
-  <a href="https://github.com/Vitor-Lopes-Rodrigues">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Vitor-Lopes-Rodrigues&show_icons=true&theme=dark"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vitor-lopes-Rodrigues&layout=compact&langs_count=7&theme=dark"/>
-<div>
-  <a href="https://www.instagram.com/vitor_lopes_rodrigues/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a> 
-  <a href="https://www.linkedin.com/in/vitor-lopes-a183a71b7/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href ="email:lopesvitor153@gmail.com.br" alt="lopesvitor153@gmail.com"> <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+<img src="assets/header.svg" alt="Vitor Lopes — Desenvolvedor de Software e Cientista de Dados com IA" width="100%"/>
 
- ## Tecnologias que uso no meu dia
- <div style="display: inline_block"><br/>
-    <img align="center" alt="c#" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"/>
-    <img align="center" alt="PostgresSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-    <img align="center" alt="Mysql" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
-    <img align="center" alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-    <img align="center" alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-    <img align="center" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/> 
-    <img align="center" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-    <img align="center" alt="Kotlin" src="https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white"/>
-    <img align="center" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-    <img align="center" alt="Git" src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white"/>
-    <img align="center" alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-    <img align="center" alt="Material-UI" src="https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white"/>
-    <img align="center" alt="Sprig" src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-    <img align="center" alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-    <img align="center" alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-    <img align="center" alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+<br/>
 
- </div>
+### Treinar um modelo e treinar um arremesso seguem a mesma regra:
+### **errar → ajustar → repetir.**
 
-##
+<img src="assets/divider.svg" alt="" width="100%"/>
 
- ## ⚡ Database
-  <div>
-    <img align="center" alt="Postgres" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-    <img align="center" alt="Mysql" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
-    <img align="center" alt="Sql-Lite" src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  </div>
-
-
- ## ⏱️ Workflow Platforms & Office
- <div>
-    <img align="center" alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white"/>
-    <img align="center" alt="Trello" src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white"/>
-    <img align="center" alt="Microsoft Word" src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white"/>
-    <img align="center" alt="Microsoft Visio" src="https://img.shields.io/badge/Microsoft_Visio-3955A3?style=for-the-badge&logo=microsoft-visio&logoColor=white"/>
-    <img align="center" alt="Micorsoft Powepoint" src="https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white"/>
-    <img align="center" alt="Microsoft Excel" src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
 </div>
 
- ##
+## `// whoami`
 
- ## 🏆 GitHub Trophies
-[![trophy](https://github-profile-trophy.vercel.app/?username=Vitor-Lopes-Rodrigues&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+```python
+class Vitor:
+    nome       = "Vitor Lopes"
+    papel      = ["Desenvolvedor de Software", "Cientista de Dados com IA"]
+    formacao   = "Sistemas de Informação"
+    agora      = "Pós-graduação em Ciência de Dados com IA"
+    estudando  = "de tudo um pouco"
+    fora_do_codigo = "Basquete 🏀"
 
- ## ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=algolia) 
----
+    def treinar(self):
+        while True:
+            self.errar()
+            self.ajustar()
+            self.repetir()   # é assim que modelo e arremesso melhoram
+```
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vitor-Lopes-Rodrigues/Vitor-Lopes-Rodrigues/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vitor-Lopes-Rodrigues/Vitor-Lopes-Rodrigues/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Vitor-Lopes-Rodrigues/Vitor-Lopes-Rodrigues/output/github-contribution-grid-snake.svg">
-</picture>
+<div align="center">
+<img src="assets/divider.svg" alt="" width="100%"/>
+</div>
 
+## 🧠 Minha stack é uma rede neural
 
+Linguagens entram, frameworks transformam, dados e infraestrutura sustentam, e a saída é **software** e **modelos de IA**.
 
+<div align="center">
+<img src="assets/stack-network.svg" alt="Rede neural animada com a stack: Python, C#, Java, Kotlin, JavaScript → React, Angular, Spring, Node.js, Bootstrap, MUI → PostgreSQL, MySQL, SQLite, Docker, Linux, Git → Software e Modelos de IA" width="100%"/>
+</div>
+
+<details>
+<summary>Prefere em texto? Abra aqui</summary>
+
+- **Linguagens:** Python, C#, Java, Kotlin, JavaScript
+- **Frameworks e UI:** React, Angular, Spring, Node.js, Bootstrap, Material-UI
+- **Dados e infra:** PostgreSQL, MySQL, SQLite, Docker, Linux, Git
+- **Gestão e escritório:** Jira, Trello, Word, Visio, PowerPoint, Excel
+
+</details>
+
+## 🏀 Shot chart: onde eu jogo
+
+Cada zona da quadra é um pedaço do meu dia a dia. A zona mais quente, lá no fundo, depois da linha de três, é **IA e Machine Learning**: o que estou treinando agora.
+
+<div align="center">
+<img src="assets/shot-chart.svg" alt="Meia quadra de basquete: Python e bancos de dados no garrafão; C#, Java e Spring à esquerda; React, Angular, JavaScript e Node.js à direita; Docker, Linux e Git no topo do garrafão; IA e Machine Learning como zona quente fora da linha de três" width="100%"/>
+</div>
+
+## 📋 Playbook: quadra × modelo
+
+Tudo o que aprendi em quadra tem tradução direta para ciência de dados.
+
+| Na quadra | No modelo |
+|---|---|
+| Repetir o mesmo arremesso até a mão ajustar | **Gradient descent**: pequenos ajustes a cada erro |
+| Treino perfeito, jogo ruim | **Overfitting**: decorou o treino, não generalizou |
+| Jogar contra quem você nunca enfrentou | **Validação e teste**: o jogo real é o que importa |
+| Rodízio de quintetos e banco forte | **Ensemble**: vários modelos juntos vencem um só |
+| Rever o vídeo do jogo | **Análise de erros**: onde, quando e por que errou |
+| Ninguém ganha sozinho | **Pipeline e time**: dado, código e negócio no mesmo quinteto |
+
+## 🔭 Em treino agora
+
+- 📚 **Pós-graduação em Ciência de Dados com IA**
+- 🌱 Estudando de tudo um pouco, sempre com o próximo experimento em mente
+- 🏀 Quando sobra tempo, vou para a quadra
+
+## 📬 Bora jogar junto?
+
+<div align="center">
+
+[**LinkedIn**](https://www.linkedin.com/in/vitor-lopes-rodrigues/)  ·  [**Instagram**](https://www.instagram.com/vitor_lopes_rodrigues/)  ·  [**E-mail**](mailto:lopesvitor153@gmail.com)  ·  [**GitHub**](https://github.com/Vitor-Lopes-Rodrigues)
+
+<br/>
+
+<img src="assets/footer-loss.svg" alt="Curva de loss decaindo: ainda treinando" width="100%"/>
+
+</div>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 80" width="1200" height="80" role="img" aria-labelledby="t d">
+<title id="t">Divisor</title>
+<desc id="d">Uma bola quicando com alturas decrescentes, como uma função convergindo.</desc>
+<defs><linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#ff7a1a" stop-opacity="0"/><stop offset=".5" stop-color="#f472b6" stop-opacity=".7"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient></defs>
+<rect x="100" y="66" width="1000" height="2" rx="1" fill="url(#ln)"/>
+<path d="M235.0,66 Q385.0,-38.0 535.0,66 Q628.0,8.8 721.0,66 Q778.7,34.5 836.3,66 Q872.1,48.7 907.8,66 Q930.0,56.5 952.1,66 Q965.9,60.8 979.6,66 Q988.2,63.1 996.7,66" fill="none" stroke="#ff7a1a" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="2 6"/>
+<g><animateMotion dur="5s" repeatCount="indefinite" path="M235.0,66 Q385.0,-38.0 535.0,66 Q628.0,8.8 721.0,66 Q778.7,34.5 836.3,66 Q872.1,48.7 907.8,66 Q930.0,56.5 952.1,66 Q965.9,60.8 979.6,66 Q988.2,63.1 996.7,66" keyPoints="0;1;1" keyTimes="0;.85;1" calcMode="linear"/>
+<g transform="translate(0,-7)"><circle r="7" fill="#ff7a1a"/><g fill="none" stroke="#7c2d12" stroke-width="1.3" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0"/><line x1="0" y1="-7" x2="0" y2="7"/><path d="M-5.0,-5.0 Q-1.8,0 -5.0,5.0"/><path d="M5.0,-5.0 Q1.8,0 5.0,5.0"/></g><circle r="7" fill="none" stroke="#fdba74" stroke-opacity=".5" stroke-width="1"/></g></g>
+</svg>
